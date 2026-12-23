@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dce9e5"/>
+      <stop offset="1" stop-color="#aebfba"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <circle cx="110" cy="650" r="260" fill="#b7cdc7" opacity=".55"/>
+  <rect x="82" y="64" width="1036" height="592" rx="22" fill="#f7faf8" opacity=".98"/>
+  <rect x="82" y="64" width="210" height="592" rx="22" fill="#263b39"/>
+  <rect x="82" y="64" width="210" height="592" rx="22" fill="none"/>
+  <text x="122" y="126" font-family="Arial,sans-serif" font-size="32" font-weight="800" fill="#fff">SEAD</text>
+  <text x="122" y="178" font-family="Arial,sans-serif" font-size="16" fill="#d8e5e1">OVERVIEW</text>
+  <rect x="108" y="207" width="158" height="45" rx="9" fill="#3d5551"/>
+  <text x="122" y="235" font-family="Arial,sans-serif" font-size="15" fill="#fff">Dashboard</text>
+  <text x="122" y="294" font-family="Arial,sans-serif" font-size="15" fill="#bdcbc7">Inventory</text>
+  <text x="122" y="345" font-family="Arial,sans-serif" font-size="15" fill="#bdcbc7">Suppliers</text>
+  <text x="122" y="396" font-family="Arial,sans-serif" font-size="15" fill="#bdcbc7">Orders</text>
+  <text x="122" y="447" font-family="Arial,sans-serif" font-size="15" fill="#bdcbc7">Reports</text>
+
+  <text x="338" y="124" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#263b39">Stock Overview</text>
+  <text x="338" y="153" font-family="Arial,sans-serif" font-size="14" fill="#7e908b">Monitor inventory and stock movement</text>
+  <rect x="338" y="182" width="220" height="116" rx="12" fill="#edf3f1"/>
+  <rect x="578" y="182" width="220" height="116" rx="12" fill="#edf3f1"/>
+  <rect x="818" y="182" width="252" height="116" rx="12" fill="#263b39"/>
+  <text x="360" y="218" font-family="Arial,sans-serif" font-size="14" fill="#71817d">TOTAL ITEMS</text>
+  <text x="360" y="260" font-family="Arial,sans-serif" font-size="38" font-weight="800" fill="#263b39">1,284</text>
+  <text x="600" y="218" font-family="Arial,sans-serif" font-size="14" fill="#71817d">LOW STOCK</text>
+  <text x="600" y="260" font-family="Arial,sans-serif" font-size="38" font-weight="800" fill="#e77248">36</text>
+  <text x="840" y="218" font-family="Arial,sans-serif" font-size="14" fill="#bdcbc7">MONTHLY VALUE</text>
+  <text x="840" y="260" font-family="Arial,sans-serif" font-size="34" font-weight="800" fill="#fff">$84.2K</text>
+
+  <rect x="338" y="332" width="732" height="278" rx="14" fill="#fff" stroke="#dde6e2" stroke-width="2"/>
+  <text x="366" y="372" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#263b39">Recent inventory</text>
+  <line x1="366" y1="394" x2="1042" y2="394" stroke="#e6ece9" stroke-width="2"/>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#71817d">
+    <text x="366" y="423">PRODUCT</text>
+    <text x="650" y="423">CATEGORY</text>
+    <text x="830" y="423">QUANTITY</text>
+    <text x="970" y="423">STATUS</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="15" fill="#263b39">
+    <text x="366" y="464">Office Chair</text>
+    <text x="650" y="464">Furniture</text>
+    <text x="830" y="464">124</text>
+    <text x="366" y="510">Wireless Printer</text>
+    <text x="650" y="510">Equipment</text>
+    <text x="830" y="510">18</text>
+    <text x="366" y="556">USB Type-C Cable</text>
+    <text x="650" y="556">Accessories</text>
+    <text x="830" y="556">9</text>
+  </g>
+  <g>
+    <rect x="966" y="443" width="76" height="30" rx="15" fill="#dfece6"/>
+    <rect x="966" y="489" width="76" height="30" rx="15" fill="#f8ead7"/>
+    <rect x="966" y="535" width="76" height="30" rx="15" fill="#f7dfdc"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#527064">
+    <text x="1004" y="463">IN STOCK</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#9a7042">
+    <text x="1004" y="509">LOW</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#a95c52">
+    <text x="1004" y="555">URGENT</text>
+  </g>
+</svg>

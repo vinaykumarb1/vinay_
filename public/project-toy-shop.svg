@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d8e7bd"/>
+      <stop offset="1" stop-color="#96b38a"/>
+    </linearGradient>
+    <linearGradient id="shelf" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#f1e8d5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <circle cx="1030" cy="85" r="220" fill="#f7f2df" opacity=".42"/>
+  <circle cx="1030" cy="85" r="155" fill="none" stroke="#fff" stroke-width="3" opacity=".55"/>
+  <rect x="62" y="48" width="1076" height="624" rx="24" fill="#fffaf0" opacity=".98"/>
+  <rect x="62" y="48" width="1076" height="86" rx="24" fill="#fefcf5"/>
+  <path d="M62 134h1076v24H62z" fill="#ede5d3"/>
+  <text x="105" y="103" font-family="Arial,sans-serif" font-size="34" font-weight="800" fill="#263b2d">toy shop</text>
+  <text x="742" y="99" font-family="Arial,sans-serif" font-size="18" fill="#52634f">SHOP</text>
+  <text x="840" y="99" font-family="Arial,sans-serif" font-size="18" fill="#52634f">ABOUT</text>
+  <rect x="956" y="76" width="132" height="47" rx="23" fill="#e77248"/>
+  <text x="990" y="106" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">MY CART</text>
+
+  <text x="106" y="210" font-family="Arial,sans-serif" font-size="17" letter-spacing="4" fill="#7c916d">BIG SMILES START WITH PLAY</text>
+  <text x="106" y="294" font-family="Arial,sans-serif" font-size="76" font-weight="800" fill="#263b2d">Little toys.</text>
+  <text x="106" y="368" font-family="Arial,sans-serif" font-size="76" font-weight="800" fill="#263b2d">Big <tspan fill="#e77248">adventures.</tspan></text>
+  <rect x="108" y="405" width="190" height="52" rx="26" fill="#263b2d"/>
+  <text x="145" y="438" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">SHOP NOW</text>
+
+  <rect x="680" y="182" width="390" height="425" rx="195" fill="#c4d6a7"/>
+  <circle cx="875" cy="350" r="142" fill="#f7efda"/>
+  <rect x="766" y="318" width="218" height="32" rx="16" fill="#e77248"/>
+  <rect x="812" y="258" width="126" height="126" rx="45" fill="#efb64d"/>
+  <circle cx="843" cy="319" r="10" fill="#263b2d"/>
+  <circle cx="907" cy="319" r="10" fill="#263b2d"/>
+  <path d="M845 345q30 26 60 0" fill="none" stroke="#263b2d" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="800" cy="430" r="52" fill="#77a6a2"/>
+  <circle cx="800" cy="430" r="22" fill="#f8f3df"/>
+  <rect x="910" y="390" width="95" height="95" rx="18" fill="#d66b55" transform="rotate(8 957 438)"/>
+  <circle cx="935" cy="420" r="8" fill="#fff1d5"/>
+  <circle cx="977" cy="420" r="8" fill="#fff1d5"/>
+  <circle cx="956" cy="453" r="8" fill="#263b2d"/>
+</svg>
